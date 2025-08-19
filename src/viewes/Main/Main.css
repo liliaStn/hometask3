@@ -1,0 +1,17 @@
+.main{
+    padding: 12px;
+    margin: 16px;
+    grid-area: main;
+}
+section{
+    padding: 16px;
+    margin: 8px;
+}
+h2{
+    font-size: 30px;
+    color: black;
+}
+p{
+    font-size: 20px;
+    color: lightslategray;
+}

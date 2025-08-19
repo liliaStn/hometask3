@@ -1,0 +1,9 @@
+.header{
+    grid-area: header;
+    padding: 12px;
+    margin: 0;
+    background-color: black;
+}
+.header h1, .header p{
+    color:antiquewhite;
+}
